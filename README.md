@@ -66,7 +66,24 @@ The game is made for this: your arms are your legs. Any VR headset with controll
 
 ### Mouse and keyboard
 
-The left and right mouse buttons are your two arms: hold to reach and grab, let go to throw. The wheel punches, Q blocks and R eats. WASD runs, Space jumps, Shift opens the emotes, F11 is full screen and Esc shows every control. Your voice is on, push to talk or off, as you like: hold X, or Y or B in a headset. E lifts a crate of fruit onto your left arm, and the right one throws what is in it. Careful when you jump: it spills. At the instruments, hold a button and draw along the keys.
+| | Mouse and keyboard |
+|---|---|
+| Run, look | W A S D or arrow keys, mouse |
+| Left arm, right arm: hold to grab, let go to throw | left button, right button |
+| Punch, right and left | wheel forward, wheel back |
+| Jump, hold to climb | Space |
+| Hands up to block | Q or C |
+| Use, board, carry, roar | E |
+| Eat | R |
+| Emote wheel: hold, the mouse picks. Tap to repeat the last one | left Shift |
+| Push to talk, when set in the menu | X |
+| Camera, behind you or your own eyes | V |
+| Mute the game or somebody | M |
+| Play notes at an instrument | 1 to 9 and 0 |
+| Again, after a round | C |
+| Menu, full screen | Esc, F11 |
+
+The longer you hold, the harder you throw. A crate rides on your left arm: E lifts it and puts it down, the right button throws what is in it, and it spills when you jump about. At the instruments, hold a button and draw along the keys. Your voice is on, push to talk or off, as you like: that is in the menu, where every control is listed too.
 
 ### Gamepad
 
