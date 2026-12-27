@@ -19,23 +19,29 @@ Push the ground to run, shove down to jump, pull yourself up trees, ropes and sh
 | **Classic** | The burning apes are It. Get touched and you join them. The last free ape wins. |
 | **Food Fight** | Pairs with a crate of fruit against burning apes. Throw, catch, pass and score. |
 | **Echoes** | Collect bananas while ghosts repeat every move you made. |
-| **Explore** | Twelve golden bananas hidden in hard places, found together. |
+| **Bananza** | Find a dozen bananas per map, together. |
+
+You can punch in every game. One blow is a black eye, two are both, and a third before they heal knocks an ape out for two seconds. Hold your hands up to block. The Alpha does not even bruise.
 
 ## Places
 
 - **Warehouse**: racks, belts, a lift, gates and a snowy yard.
-- **Rainforest**: treehouses, rope bridges, canoes, a waterfall and a temple.
+- **Rainforest**: treehouses, rope bridges, canoes, a temple and a waterfall with a grotto behind it.
 - **Lagoon**: stilt decks, a shipwreck and a rock arch over clear water.
 - **Jungle**: a stone city the forest has taken back.
 - **Canopy**: tree houses near the treetops above a sea of mist.
 
 Every place has a spot to jam: marimba, drums, log drum. Hit softly and it whispers, hit hard and it carries. The burning apes can hear you.
 
+Outdoors there are animals to spot: capybaras, sloths, birds, caterpillars and beetles. Every kind has a close relative and a rare one that only turns up now and then. Stay away from the rim of the map, though. Something old lives there.
+
 ## How to play
 
 1. Open **[fruits-and-panic.pages.dev](https://fruits-and-panic.pages.dev)** in your headset's browser, or on a computer.
 2. Go in with your headset, or play on the screen with keyboard and mouse.
 3. Open a room and send the link to your friends. It puts them straight into your room.
+
+On a computer the left and right mouse buttons are your two arms: hold to reach and grab, let go to throw. The wheel punches, C blocks and R eats. WASD runs, Space jumps, Q opens the emotes and Esc shows every control.
 
 ## Links
 
