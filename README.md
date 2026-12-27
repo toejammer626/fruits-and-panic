@@ -5,7 +5,7 @@
 <a href="https://fruits-and-panic.pages.dev"><img src="media/play.png" alt="Play now" height="64"></a>
 <a href="https://links.akilluminati47.pages.dev"><img src="media/links.png" alt="Dev links" height="64"></a>
 
-**Apes, fruit and one big chase, played with your own two arms.**
+**Escape the burning apes to jam round the fire while they're in hot pursuit. Throw fruits and punches to win and break apes out of cages.**
 
 </div>
 
