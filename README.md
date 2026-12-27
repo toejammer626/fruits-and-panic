@@ -19,7 +19,7 @@ Push the ground to run, shove down to jump, pull yourself up trees, ropes and sh
 | **Classic** | The burning apes are It. Get touched and you join them. The last free ape wins. |
 | **Food Fight** | Pairs with a crate of fruit against burning apes. Throw, catch, pass and score. |
 | **Echoes** | Collect bananas while ghosts repeat every move you made. |
-| **Bananza** | Find a dozen bananas per map, together. |
+| **Bananza** | Find a dozen bananas per map, together. Find your next one within ten seconds for a combo, x2, x3 and up. Everybody sees who is on a run, so be quick. |
 
 You can punch in every game. One blow is a black eye, two are both, and a third before they heal knocks an ape out for two seconds. Hold your hands up to block. The Alpha does not even bruise.
 
