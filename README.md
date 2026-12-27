@@ -7,8 +7,6 @@
 
 **Apes, fruit and one big chase, played with your own two arms.**
 
-<sub><a href="media/fruits-and-panic-ultra.gif">Watch it in ultra hi-res</a></sub>
-
 </div>
 
 Push the ground to run, shove down to jump, pull yourself up trees, ropes and shelves. No download: it runs in the browser on a Quest headset, a PC headset, or any screen with a keyboard and mouse. A room holds 20 apes, and computer apes fill the empty places.
