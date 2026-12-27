@@ -1,0 +1,50 @@
+<div align="center">
+
+<a href="https://fruits-and-panic.pages.dev"><img src="media/fruits-and-panic.gif" alt="Three apes jam on marimba, drums and a log drum around a beach campfire, and the Fruits &amp; Panic logo drops in" width="100%"></a>
+
+<a href="https://fruits-and-panic.pages.dev"><img src="media/play.png" alt="Play now" height="64"></a>
+<a href="https://links.akilluminati47.pages.dev"><img src="media/links.png" alt="Dev links" height="64"></a>
+
+**Apes, fruit and one big chase, played with your own two arms.**
+
+<sub><a href="media/fruits-and-panic-ultra.gif">Watch it in ultra hi-res</a></sub>
+
+</div>
+
+Push the ground to run, shove down to jump, pull yourself up trees, ropes and shelves. No download: it runs in the browser on a Quest headset, a PC headset, or any screen with a keyboard and mouse. A room holds 20 apes, and computer apes fill the empty places.
+
+## Games
+
+| | |
+|---|---|
+| **Alpha** | One big ape hunts the rest and cages whoever it touches. Punch the padlock until it gives and free your friends. |
+| **Classic** | The burning apes are It. Get touched and you join them. The last free ape wins. |
+| **Food Fight** | Pairs with a crate of fruit against burning apes. Throw, catch, pass and score. |
+| **Echoes** | Collect bananas while ghosts repeat every move you made. |
+| **Explore** | Twelve golden bananas hidden in hard places, found together. |
+
+## Places
+
+- **Warehouse**: racks, belts, a lift, gates and a snowy yard.
+- **Rainforest**: treehouses, rope bridges, canoes, a waterfall and a temple.
+- **Lagoon**: stilt decks, a shipwreck and a rock arch over clear water.
+- **Jungle**: a stone city the forest has taken back.
+- **Canopy**: tree houses near the treetops above a sea of mist.
+
+Every place has a spot to jam: marimba, drums, log drum. Hit softly and it whispers, hit hard and it carries. The burning apes can hear you.
+
+## How to play
+
+1. Open **[fruits-and-panic.pages.dev](https://fruits-and-panic.pages.dev)** in your headset's browser, or on a computer.
+2. Go in with your headset, or play on the screen with keyboard and mouse.
+3. Open a room and send the link to your friends. It puts them straight into your room.
+
+## Links
+
+- **[Dev links](https://links.akilluminati47.pages.dev)**: everything else by the maker
+
+<!-- The game's own pages go here once they exist, one line each -->
+
+---
+
+<sub>Copyright (c) 2026. All rights reserved. Playing and sharing videos is welcome. The game's source code is not public.</sub>
