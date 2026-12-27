@@ -41,7 +41,7 @@ Outdoors there are animals to spot: capybaras, sloths, birds, caterpillars and b
 2. Go in with your headset, or play on the screen with keyboard and mouse.
 3. Open a room and send the link to your friends. It puts them straight into your room.
 
-On a computer the left and right mouse buttons are your two arms: hold to reach and grab, let go to throw. The wheel punches, C blocks and R eats. WASD runs, Space jumps, Q opens the emotes and Esc shows every control.
+On a computer the left and right mouse buttons are your two arms: hold to reach and grab, let go to throw. The wheel punches, C blocks and R eats. WASD runs, Space jumps, Q opens the emotes and Esc shows every control. E lifts a crate of fruit onto your left arm, and the right one throws what is in it. Careful when you jump: it spills. At the instruments, hold a button and draw along the keys.
 
 ## Links
 
