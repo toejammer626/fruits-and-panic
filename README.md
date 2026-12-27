@@ -9,7 +9,7 @@
 
 </div>
 
-Push the ground to run, shove down to jump, pull yourself up trees, ropes and shelves. No download: it runs in the browser on a Quest headset, a PC headset, or a PC with mouse and keyboard or a gamepad. A room holds 20 apes, and computer apes fill the empty places.
+Push the ground to run, shove down to jump, pull yourself up trees, ropes and shelves. Made for VR: it runs in the browser on any VR headset with controllers (Quest, Pico, Index, Vive, Rift, PS VR2 on PC), without a download. No headset? Play on a PC (in alpha) with mouse and keyboard or a gamepad. A room holds 20 apes, and computer apes fill the empty places.
 
 ## Games
 
@@ -37,9 +37,32 @@ Outdoors there are animals to spot: capybaras, sloths, birds, caterpillars and b
 
 ## How to play
 
-1. Open **[fruits-and-panic.pages.dev](https://fruits-and-panic.pages.dev)** in your headset's browser, or on a computer.
-2. Go in with your headset, or play on a PC (in alpha) with mouse and keyboard or a gamepad.
+1. Open **[fruits-and-panic.pages.dev](https://fruits-and-panic.pages.dev)** in your VR headset's browser, or in Chrome or Edge on your PC.
+2. Press **Enter VR** and go in with your own two arms. No headset? Press **Play here** for the PC version (in alpha).
 3. Open a room and send the link to your friends. It puts them straight into your room.
+
+### In VR
+
+The game is made for this: your arms are your legs. Any VR headset with controllers can play, right in the browser and without a download.
+
+- **Quest, Pico** and other headsets with a browser of their own: open the page in the headset and press **Enter VR**.
+- **PC headsets** (Index, Vive, Rift, PS VR2 with the PC adapter, or a Quest over a cable or Wi-Fi): start SteamVR or your headset's own software, open the page in Chrome or Edge on the PC and press **Enter VR**.
+- You need both controllers, hand tracking is not used. Play standing or sitting, with an arm's length of free space all around.
+- New to VR, or a little dizzy? Turn in steps of 30 or 45 degrees, and let the edges go dark while you move. Both are in the menu.
+
+| In VR | |
+|---|---|
+| Run | push the floor behind you |
+| Jump | shove down with both hands, then lift them |
+| Climb | press a trunk, a rack or a wall and pull |
+| Grab, throw | close your hand on fruit, ropes and vines, swing and let go |
+| Turn | flick either stick |
+| Punch | make a fist and swing |
+| Block | hands up in front of your face |
+| Wave, drum | open hand up high from side to side, fists on your chest |
+| Roar, as the Alpha | both hands up |
+| Push to talk | hold Y or B |
+| Menu | three-line button, X or A |
 
 ### Mouse and keyboard
 
@@ -62,7 +85,7 @@ Plug one in or pair it, press any button and play. The game shows the button nam
 | Push to talk | D-pad up | the same |
 | Emote wheel: hold, right stick picks | D-pad down | the same |
 | Camera, behind you or your own eyes | View | Share |
-| Camera back behind you (not with "Your own eyes") | press the right stick in | the same |
+| Camera back behind you. With "Your own eyes": a quick turn right round | press the right stick in | the same |
 | Menu | Start | Options |
 | Full screen | hold View | hold Share |
 
