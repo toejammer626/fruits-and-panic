@@ -9,7 +9,7 @@
 
 </div>
 
-Push the ground to run, shove down to jump, pull yourself up trees, ropes and shelves. No download: it runs in the browser on a Quest headset, a PC headset, or any screen with a keyboard and mouse. A room holds 20 apes, and computer apes fill the empty places.
+Push the ground to run, shove down to jump, pull yourself up trees, ropes and shelves. No download: it runs in the browser on a Quest headset, a PC headset, or a PC with mouse and keyboard or a gamepad. A room holds 20 apes, and computer apes fill the empty places.
 
 ## Games
 
@@ -38,10 +38,35 @@ Outdoors there are animals to spot: capybaras, sloths, birds, caterpillars and b
 ## How to play
 
 1. Open **[fruits-and-panic.pages.dev](https://fruits-and-panic.pages.dev)** in your headset's browser, or on a computer.
-2. Go in with your headset, or play on the screen with keyboard and mouse.
+2. Go in with your headset, or play on a PC (in alpha) with mouse and keyboard or a gamepad.
 3. Open a room and send the link to your friends. It puts them straight into your room.
 
-On a computer the left and right mouse buttons are your two arms: hold to reach and grab, let go to throw. The wheel punches, Q blocks and R eats. WASD runs, Space jumps, Shift opens the emotes, F11 is full screen and Esc shows every control. Your voice is on, push to talk or off, as you like: hold X, or Y or B in a headset. E lifts a crate of fruit onto your left arm, and the right one throws what is in it. Careful when you jump: it spills. At the instruments, hold a button and draw along the keys.
+### Mouse and keyboard
+
+The left and right mouse buttons are your two arms: hold to reach and grab, let go to throw. The wheel punches, Q blocks and R eats. WASD runs, Space jumps, Shift opens the emotes, F11 is full screen and Esc shows every control. Your voice is on, push to talk or off, as you like: hold X, or Y or B in a headset. E lifts a crate of fruit onto your left arm, and the right one throws what is in it. Careful when you jump: it spills. At the instruments, hold a button and draw along the keys.
+
+### Gamepad
+
+Plug one in or pair it, press any button and play. The game shows the button names of the pad in your hands, and mouse and keyboard keep working next to it.
+
+| | Xbox | PlayStation |
+|---|---|---|
+| Run, look | left stick, right stick | the same |
+| Left arm, right arm: hold to grab, let go to throw | LT, RT | L2, R2 |
+| Punch, left and right | LB, RB | L1, R1 |
+| Jump, hold to climb | A | Cross |
+| Climb, too | hold the left stick in | the same |
+| Hands up to block | B | Circle |
+| Use, board, carry, roar | X | Square |
+| Eat, and go again after a round | Y | Triangle |
+| Push to talk | D-pad up | the same |
+| Emote wheel: hold, right stick picks | D-pad down | the same |
+| Camera, behind you or your own eyes | View | Share |
+| Camera back behind you (not with "Your own eyes") | press the right stick in | the same |
+| Menu | Start | Options |
+| Full screen | hold View | hold Share |
+
+Nintendo pads work the same way, by where the buttons sit. The D-pad or the left stick walks through every menu. Look speed, flipped look and rumble are in the menu under Gamepad.
 
 ## Links
 
