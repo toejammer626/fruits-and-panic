@@ -19,17 +19,30 @@ Push the ground to run, shove down to jump, pull yourself up trees, ropes and sh
 | **Classic** | The burning apes are It. Get touched and you join them. The last free ape wins. |
 | **Food Fight** | Pairs with a crate of fruit against burning apes. Throw, catch, pass and score. |
 | **Echoes** | Collect bananas while ghosts repeat every move you made. |
+| **Run & Gun** | Everyone for themselves with a fruit gun. Shoot burning apes and each other, a wheel decides how many it takes. Whoever you take out becomes an echo you cannot hit until they get you back. |
 | **Bananza** | Find a dozen bananas per map, together. Find your next one within ten seconds for a combo, x2, x3 and up. Everybody sees who is on a run, so be quick. |
 
 You can punch in every game. One blow is a black eye, two are both, and a third before they heal knocks an ape out for two seconds. Hold your hands up to block. The Alpha does not even bruise.
 
 ## Places
 
+Two packs of five take turns. Every full and half hour the maps on the table in the lobby turn over, in every room at the same moment. A host can also stay on one pack (Match rules).
+
+**The first five**
+
 - **Warehouse**: racks, belts, a lift, gates and a snowy yard.
 - **Rainforest**: treehouses, rope bridges, canoes, a temple and a waterfall with a grotto behind it.
 - **Lagoon**: stilt decks, a shipwreck and a rock arch over clear water.
 - **Jungle**: a stone city the forest has taken back.
 - **Canopy**: tree houses near the treetops above a sea of mist.
+
+**Winter in the mountains**
+
+- **Station**: a wooden hall with a snowed-in steam train you can run through, platforms to crawl under, a hand cart, a clock tower and a yard.
+- **Maples**: red leaves and the first snow, a high arched bridge over the river, a mill, and steps up to a cliff.
+- **Castle**: white storeys on a mound of stone, eight gates, a walk on the wall, and a frozen moat that is the fastest way round.
+- **Ropeway**: two peaks above the clouds with cabins between them, ice slides and a net of ropes that throws you back up.
+- **Hot Springs**: warm pools in deep snow, steam to hide in, capybaras in the water. It takes turns with the **Iced Lagoon**, where the sea has frozen over.
 
 Every place has a spot to jam: marimba, drums, log drum. Hit softly and it whispers, hit hard and it carries. The burning apes can hear you.
 
