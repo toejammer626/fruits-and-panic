@@ -26,7 +26,7 @@ You can punch in every game. One blow is a black eye, two are both, and a third 
 
 ## Places
 
-Two packs of five take turns. Every full and half hour the maps on the table in the lobby turn over, in every room at the same moment. A host can also stay on one pack (Match rules).
+Three packs of five take turns. Every full and half hour the maps on the table in the lobby turn over, in every room at the same moment. A host can also stay on one pack (Match rules).
 
 **The first five**
 
@@ -44,7 +44,15 @@ Two packs of five take turns. Every full and half hour the maps on the table in 
 - **Ropeway**: two peaks above the clouds with cabins between them, ice slides and a net of ropes that throws you back up.
 - **Hot Springs**: warm pools in deep snow, steam to hide in, capybaras in the water. It takes turns with the **Iced Lagoon**, where the sea has frozen over.
 
-Every place has a spot to jam: marimba, drums, log drum. Hit softly and it whispers, hit hard and it carries. The burning apes can hear you.
+**The great river**
+
+- **Volcano**: a crater of black columns with rope bridges over the lava, ledges on its walls, and geysers that throw you up when they blow.
+- **Falls**: four curtains of water with a ledge behind them to hide on, a gondola across the gorge, and shafts to jump into.
+- **Savanna**: a hollow baobab as tall as a house, high bridges from crown to crown, and tall grass that hides you even on the run while the wind blows.
+- **Factory**: fruit rides in on belts and ends up in a great glass tank of juice. Ride along, hang on to the pallets under the roof, and mind the puddles. It takes turns with the **Blackout**, the Warehouse without power: carry a lantern, start the generator, or stay in the dark.
+- **Mangrove**: tunnels under the roots, boardwalks above the water, and an old ship on the bank with a hold to run through and a basket on its mast.
+
+Every place has a spot to jam: marimba, drums, and a log drum or a floor kalimba. Hit softly and it whispers, hit hard and it carries. The burning apes can hear you.
 
 Outdoors there are animals to spot: capybaras, sloths, birds, caterpillars and beetles. Every kind has a close relative and a rare one that only turns up now and then. Stay away from the rim of the map, though. Something old lives there.
 
