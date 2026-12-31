@@ -17,7 +17,7 @@ Push the ground to run, shove down to jump, pull yourself up trees, ropes and sh
 |---|---|
 | **Alpha** | One big ape hunts the rest and cages whoever it touches. Punch the padlock until it gives and free your friends. |
 | **Classic** | The burning apes are It. Get touched and you join them. The last free ape wins. |
-| **Food Fight** | Pairs with a crate of fruit against burning apes. Throw, catch, pass and score. |
+| **Food Fight** | All of you against wave after wave of burning apes, up to 60 at once. Whoever you put out stays out. Every wave is larger, faster and tougher, and every fifth brings an Alpha. Break your friends out of their cages: if all of you get caught, the wave starts again, and you have three tries. |
 | **Echoes** | Collect bananas while ghosts repeat every move you made. |
 | **Run & Gun** | Everyone for themselves with a fruit gun. Shoot burning apes and each other, a wheel decides how many it takes. Whoever you take out becomes an echo you cannot hit until they get you back. |
 | **Bananza** | Find a dozen bananas per map, together. Find your next one within ten seconds for a combo, x2, x3 and up. Everybody sees who is on a run, so be quick. |
@@ -26,7 +26,7 @@ You can punch in every game. One blow is a black eye, two are both, and a third 
 
 ## Places
 
-Three packs of five take turns. Every full and half hour the maps on the table in the lobby turn over, in every room at the same moment. A host can also stay on one pack (Match rules).
+Three packs of five take turns. Every full and half hour the maps on the table in the lobby turn over, in every room at the same moment. The host can bring on the next five at once (Next set, on the map table) or stay on one pack (Match rules).
 
 **The first five**
 
@@ -52,7 +52,7 @@ Three packs of five take turns. Every full and half hour the maps on the table i
 - **Factory**: they make fruit leather here. Fruit goes through toothed mills into three copper kettles, runs out as a wide sheet, through a glowing oven and in loops under the roof. Ride along, hide between the sheets that hang to dry, slide across the pulp in a kettle, and mind the puddles.
 - **Mangrove**: tunnels under the roots, boardwalks above the water, and an old ship on the bank with a hold to run through and a basket on its mast.
 
-Every place has a spot to jam: marimba, drums, and a log drum or a floor kalimba. Hit softly and it whispers, hit hard and it carries. The burning apes can hear you.
+Every place has a spot to jam: marimba, drums, and a log drum or a floor kalimba. On the Volcano the band plays in a hut with two roofs, right beside a warm pool. Hit softly and it whispers, hit hard and it carries. The burning apes can hear you.
 
 Outdoors there are animals to spot: capybaras, sloths, birds, caterpillars and beetles. Every kind has a close relative and a rare one that only turns up now and then. Stay away from the rim of the map, though. Something old lives there.
 
@@ -95,6 +95,7 @@ The game is made for this: your arms are your legs. Any VR headset with controll
 | Jump, hold to climb | Space |
 | Hands up to block | Q or C |
 | Use, board, carry, roar | E |
+| Run & Gun: shoot, hold to aim closer | left button, right button |
 | Eat | R |
 | Emote wheel: hold, the mouse picks. Tap to repeat the last one | left Shift |
 | Push to talk, when set in the menu | X |
@@ -119,6 +120,7 @@ Plug one in or pair it, press any button and play. The game shows the button nam
 | Climb, too | hold the left stick in | the same |
 | Hands up to block | B | Circle |
 | Use, board, carry, roar | X | Square |
+| Run & Gun: shoot, hold to aim closer | RT, LT | R2, L2 |
 | Eat, and go again after a round | Y | Triangle |
 | Push to talk | D-pad up | the same |
 | Emote wheel: hold, right stick picks | D-pad down | the same |
@@ -127,7 +129,7 @@ Plug one in or pair it, press any button and play. The game shows the button nam
 | Menu | Start | Options |
 | Full screen | hold View | hold Share |
 
-Nintendo pads work the same way, by where the buttons sit. The D-pad or the left stick walks through every menu. Look speed, flipped look and rumble are in the menu under Gamepad.
+Nintendo pads work the same way, by where the buttons sit. The D-pad or the left stick walks through every menu. Look speed, flipped look and rumble are in the menu under Settings.
 
 ## Links
 
