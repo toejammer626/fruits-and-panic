@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <a href="https://fruits-and-panic.pages.dev"><img src="media/fruits-and-panic.gif" alt="Three apes jam on marimba, drums and a log drum around a beach campfire, and the Fruits &amp; Panic logo drops in" width="100%"></a>
 
@@ -10,17 +10,6 @@
 </div>
 
 Push the ground behind you to run, shove down to jump, and pull yourself up trees, ropes and shelves. Play in a WebXR browser with a headset and two controllers, or in Chrome or Edge on PC with a mouse and keyboard or a gamepad. Rooms hold up to 20 players.
-
-## New in 1.23.1
-
-The band turns toward the instruments and reaches with the nearer hand. Watch their shoulders shift while their feet stay planted.
-
-## Also new in 1.23.0
-
-- **Watch your step on Canopy and Falls.** Rope bridges sway under your feet. Jump together and a bridge can snap. Look for bananas on the bank while the ropes haul it back up.
-- **Grab a friend for a vine swing.** Hold on with one hand and catch a vine with the other. Grips slip after five seconds. Hosts can turn **Grabbing** off in **Match rules**.
-- **Try a throw at the edge of a platform.** Juice wraps around tree bark and beads over ledges. Orange juice runs farther than mango.
-- **Stay for the film.** Leave the Play screen or main menu idle for a minute on desktop. Move the mouse or press a key to bring down the wooden sign. Choose **Keep watching** or **Exit film**. Leave the sign alone and it swings away.
 
 ## Games
 
