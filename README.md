@@ -46,7 +46,7 @@
 <a href="https://fruits-and-panic.pages.dev"><img src="media/play.png" alt="Play" height="64"></a>
 <a href="https://links.akilluminati47.pages.dev"><img src="media/links.png" alt="AK &amp; Co. Studio" height="64"></a>
 
-**[Fruits & Panic](https://fruits-and-panic.pages.dev) · 1.23.6 · Alpha**<br>
+**[Fruits & Panic](https://fruits-and-panic.pages.dev) · 1.23.7 · Alpha**<br>
 WebXR · PC · [AK & Co. Studio](https://links.akilluminati47.pages.dev)
 
 </div>
