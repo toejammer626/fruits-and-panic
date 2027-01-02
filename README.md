@@ -1,19 +1,69 @@
-﻿<div align="center">
+<table align="center">
+<tr>
+<td align="center"><a href="https://fruits-and-panic.pages.dev"><img src="media/banana.png" width="88" alt="Fruits &amp; Panic"></a><br><a href="https://fruits-and-panic.pages.dev"><strong>Play</strong></a></td>
+<td align="center" dir="ltr">
+<strong>English</strong> ·
+<a href="README.es.md">Español</a> ·
+<a href="README.pt-BR.md">Português (Brasil)</a> ·
+<a href="README.pt.md">Português</a> ·
+<a href="README.fr.md">Français</a> ·
+<a href="README.de.md">Deutsch</a> ·
+<a href="README.it.md">Italiano</a> ·
+<a href="README.nl.md">Nederlands</a> ·
+<a href="README.da.md">Dansk</a> ·
+<a href="README.sv.md">Svenska</a> ·
+<a href="README.pl.md">Polski</a> ·
+<a href="README.cs.md">Čeština</a> ·
+<a href="README.hr.md">Hrvatski</a> ·
+<a href="README.sr.md">Srpski</a> ·
+<a href="README.bg.md">Български</a> ·
+<a href="README.ru.md">Русский</a> ·
+<a href="README.el.md">Ελληνικά</a> ·
+<a href="README.hu.md">Magyar</a> ·
+<a href="README.ro.md">Română</a> ·
+<a href="README.gl.md">Galego</a> ·
+<a href="README.sq.md">Shqip</a> ·
+<a href="README.tr.md">Türkçe</a> ·
+<a href="README.ar.md">العربية</a> ·
+<a href="README.fa.md">فارسی</a> ·
+<a href="README.ja.md">日本語</a> ·
+<a href="README.ko.md">한국어</a> ·
+<a href="README.zh-CN.md">简体中文</a> ·
+<a href="README.zh-TW.md">繁體中文</a> ·
+<a href="README.vi.md">Tiếng Việt</a> ·
+<a href="README.lo.md">ລາວ</a> ·
+<a href="README.id.md">Bahasa Indonesia</a> ·
+<a href="README.fil.md">Filipino</a> ·
+<a href="README.ceb.md">Cebuano</a>
+</td>
+</tr>
+</table>
 
-<a href="https://fruits-and-panic.pages.dev"><img src="media/fruits-and-panic.gif" alt="Three apes jam on marimba, drums and a log drum around a beach campfire, and the Fruits &amp; Panic logo drops in" width="100%"></a>
+<div align="center">
 
-<a href="https://fruits-and-panic.pages.dev"><img src="media/play.png" alt="Play now" height="64"></a>
-<a href="https://links.akilluminati47.pages.dev"><img src="media/links.png" alt="Dev links" height="64"></a>
+<a href="https://fruits-and-panic.pages.dev"><img src="media/fruits-and-panic.gif" alt="Fruits &amp; Panic" width="100%"></a>
 
-**Escape the burning apes to jam round the fire while they're in hot pursuit. Throw fruits and punches to win and break apes out of cages.**
+<a href="https://fruits-and-panic.pages.dev"><img src="media/play.png" alt="Play" height="64"></a>
+<a href="https://links.akilluminati47.pages.dev"><img src="media/links.png" alt="AK &amp; Co. Studio" height="64"></a>
+
+**[Fruits & Panic](https://fruits-and-panic.pages.dev) · 1.23.2 · Alpha**<br>
+WebXR · PC · [AK & Co. Studio](https://links.akilluminati47.pages.dev)
 
 </div>
 
+**Escape the burning apes to jam round the fire while they're in hot pursuit. Throw fruits and punches to win and break apes out of cages.**
+
 Push the ground behind you to run, shove down to jump, and pull yourself up trees, ropes and shelves. Play in a WebXR browser with a headset and two controllers, or in Chrome or Edge on PC with a mouse and keyboard or a gamepad. Rooms hold up to 20 players.
+
+## In the lobby
+
+Touch an ape with an open hand or a fist to play as that character. You can keep your hand out as you move between apes. Your own choice appears in black lettering on a gold wooden nameplate. Each player chooses independently.
+
+Press a painted tile to change a setting. The rim flashes as the tile moves. Choose the maps at the podium and use the blue **Start** button on the **Match rules** board.
 
 ## Games
 
-| | |
+| Game | Goal |
 |---|---|
 | **Alpha** | One big ape hunts the rest and cages whoever it touches. Punch the padlock until it gives and free your friends. |
 | **Classic** | The burning apes are It. Get touched and you join them. The last free ape wins. |
@@ -24,45 +74,47 @@ Push the ground behind you to run, shove down to jump, and pull yourself up tree
 
 You can punch in every game. One blow is a black eye, two are both, and a third before they heal knocks an ape out for two seconds. Hold your hands up to block. The Alpha does not even bruise.
 
-## Places
+## Maps and rotation
 
-The map table holds five maps at a time. **By the clock** changes sets on the hour and half hour. The host can press **Next set** on the table to skip immediately and start a fresh 30 minutes for that room. To stay on a set, choose **Original**, **River** or **Winter** under **Maps** on the **Match rules** board.
+The three sets cover 16 maps. Five appear on the table at a time. **By the clock** changes sets on the hour and half hour. The host can press **Next set** on the table to skip immediately and start a fresh 30 minutes for that room. To stay on a set, choose **Original**, **River** or **Winter** under **Maps** on the **Match rules** board.
 
 Pick a map photo to put it first. Use the painted **On** and **Off** switches to choose which maps to play, then press the blue **Start** tile on the wall.
 
 **Original**
 
-- **Warehouse**: racks, belts, a lift, gates and a snowy yard.
-- **Rainforest**: treehouses, rope bridges, canoes, a temple and a waterfall with a grotto behind it.
-- **Lagoon**: stilt decks, a shipwreck and a rock arch over clear water.
-- **Jungle**: a stone city the forest has taken back.
-- **Canopy**: tree houses near the treetops above a sea of mist.
+- **Warehouse** · racks, belts, a lift, gates and a snowy yard.
+- **Rainforest** · treehouses, rope bridges, canoes, a temple and a waterfall with a grotto behind it.
+- **Lagoon** · stilt decks, a shipwreck and a rock arch over clear water.
+- **Jungle** · a stone city the forest has taken back.
+- **Canopy** · tree houses near the treetops above a sea of mist.
 
 **Winter**
 
-- **Station**: a wooden hall with a snowed-in steam train you can run through, platforms to crawl under, a hand cart, a clock tower and a yard.
-- **Maples**: red leaves and the first snow, a high arched bridge over the river, a mill, and steps up to a cliff.
-- **Castle**: white storeys on a mound of stone, eight gates, a walk on the wall, and a frozen moat that is the fastest way round.
-- **Ropeway**: two peaks above the clouds with cabins between them, ice slides and a net of ropes that throws you back up.
-- **Hot Springs**: warm pools in deep snow, steam to hide in, capybaras in the water. It takes turns with the **Iced Lagoon**, where the sea has frozen over.
+- **Station** · a wooden hall with a snowed-in steam train you can run through, platforms to crawl under, a hand cart, a clock tower and a yard.
+- **Maples** · red leaves and the first snow, a high arched bridge over the river, a mill, and steps up to a cliff.
+- **Castle** · white storeys on a mound of stone, eight gates, a walk on the wall, and a frozen moat that is the fastest way round.
+- **Ropeway** · two peaks above the clouds with cabins between them, ice slides and a net of ropes that throws you back up.
+- **Hot Springs** · warm pools in deep snow, steam to hide in, capybaras in the water. It takes turns with the **Iced Lagoon**, where the sea has frozen over.
 
 **River**
 
-- **Volcano**: a torn summit high above a sea of clouds. Black columns like stairs, a fall of lava, rope bridges, and geysers that throw you up when they blow.
-- **Falls**: four curtains of water with a ledge behind them to hide on, a gondola across the gorge, and shafts to jump into.
-- **Savanna**: a hollow baobab as tall as a house, high bridges from crown to crown, and tall grass that hides you even on the run while the wind blows.
-- **Factory**: they make fruit leather here. Fruit goes through toothed mills into three copper kettles, runs out as a wide sheet, through a glowing oven and in loops under the roof. Ride along, hide between the sheets that hang to dry, slide across the pulp in a kettle, and watch the cutting blade. One hit costs three hearts.
-- **Mangrove**: tunnels under the roots, boardwalks above the water, and an old ship on the bank with a hold to run through and a basket on its mast.
+- **Volcano** · a torn summit high above a sea of clouds. Black columns like stairs, a fall of lava, rope bridges, and geysers that throw you up when they blow.
+- **Falls** · four curtains of water with a ledge behind them to hide on, a gondola across the gorge, and shafts to jump into.
+- **Savanna** · a hollow baobab as tall as a house, high bridges from crown to crown, and tall grass that hides you even on the run while the wind blows.
+- **Factory** · they make fruit leather here. Fruit goes through toothed mills into three copper kettles, runs out as a wide sheet, through a glowing oven and in loops under the roof. Ride along, hide between the sheets that hang to dry, slide across the pulp in a kettle, and watch the cutting blade. One hit costs three hearts.
+- **Mangrove** · tunnels under the roots, boardwalks above the water, and an old ship on the bank with a hold to run through and a basket on its mast.
 
-Every place has a spot to jam: marimba, drums, and a log drum or a floor kalimba. On the Volcano the band plays in a hut with two roofs, right beside a warm pool. Hit softly and it whispers, hit hard and it carries. The burning apes can hear you.
+Every place has a spot to jam with marimba, drums, and a log drum or a floor kalimba. On the Volcano the band plays in a hut with two roofs, right beside a warm pool. Hit softly and it whispers, hit hard and it carries. The burning apes can hear you.
 
-Outdoors there are animals to spot: capybaras, sloths, birds, caterpillars and beetles. Every kind has a close relative and a rare one that only turns up now and then. Stay away from the rim of the map, though. Something old lives there.
+Outdoors there are animals to spot, including capybaras, sloths, birds, caterpillars and beetles. Every kind has a close relative and a rare one that only turns up now and then. Stay away from the rim of the map, though. Something old lives there.
 
 ## How to play
 
 1. Open **[Fruits & Panic](https://fruits-and-panic.pages.dev)** in your browser and press **Play** when it appears.
 2. Choose **Enter VR** with your controllers ready, or **Play here** on a PC.
 3. To play together, use **Play with friends**. Send your room link or share the room code.
+
+If the band is playing on the idle screen, choose **Keep watching** or **Exit film** when the wooden sign appears.
 
 ### Crossplay
 
@@ -74,10 +126,10 @@ Your arms are your legs. You can play right in the browser without a download.
 
 - **Quest, Pico** and other headsets with a browser of their own: open the page in the headset and press **Enter VR**.
 - **PC headsets** (Index, Vive, Rift, PS VR2 with the PC adapter, or a Quest over a cable or Wi-Fi): start SteamVR or your headset's own software, open the page in Chrome or Edge on the PC and press **Enter VR**.
-- You need both controllers, hand tracking is not used. Play standing or sitting, with an arm's length of free space all around.
+- Use two tracked controllers. Play standing or sitting, with an arm's length of free space all around.
 - New to VR, or a little dizzy? Turn in steps of 30 or 45 degrees, and let the edges go dark while you move. Both are in the menu.
 
-| In VR | |
+| Action | In VR |
 |---|---|
 | Run | push the floor behind you |
 | Jump | shove down with both hands, then lift them |
@@ -93,17 +145,17 @@ Your arms are your legs. You can play right in the browser without a download.
 
 ### Mouse and keyboard
 
-| | Mouse and keyboard |
+| Action | Mouse and keyboard |
 |---|---|
 | Run, look | W A S D or arrow keys, mouse |
-| Left arm, right arm: hold to grab, let go to throw | left button, right button |
+| Left arm, right arm · hold to grab, let go to throw | left button, right button |
 | Punch, right and left | wheel forward, wheel back |
 | Jump, hold to climb | Space |
 | Hands up to block | Q or C |
 | Use, board, carry, roar | E |
-| Run & Gun: shoot, hold to aim closer | left button, right button |
+| Run & Gun · shoot, hold to aim closer | left button, right button |
 | Eat | R |
-| Emote wheel: hold, the mouse picks. Tap to repeat the last one | left Shift |
+| Emote wheel · hold, the mouse picks. Tap to repeat the last one | left Shift |
 | Push to talk, when set in the menu | X |
 | Switch First Person and Third Person | V |
 | Mute the game or somebody | M |
@@ -111,25 +163,25 @@ Your arms are your legs. You can play right in the browser without a download.
 | Again, after a round | C |
 | Menu, full screen | Esc, F11 |
 
-The longer you hold, the harder you throw. A crate rides on your left arm: E lifts it and puts it down, the right button throws what is in it, and it spills when you jump about. At the instruments, hold a button and draw along the keys. Your voice is on, push to talk or off, as you like: that is in the menu, where every control is listed too.
+The longer you hold, the harder you throw. A crate rides on your left arm. Press E to lift it or put it down. Use the right button to throw fruit. Jumping can spill the crate. At an instrument, hold either mouse button and slide along the keys. Hold both to play with both hands. Your voice is on, push to talk or off, as you like. The menu lists every control.
 
 ### Gamepad
 
 Plug one in or pair it, press any button and play. The game shows the button names of the pad in your hands, and mouse and keyboard keep working next to it.
 
-| | Xbox | PlayStation |
+| Action | Xbox | PlayStation |
 |---|---|---|
 | Run, look | left stick, right stick | the same |
-| Left arm, right arm: hold to grab, let go to throw | LT, RT | L2, R2 |
+| Left arm, right arm · hold to grab, let go to throw | LT, RT | L2, R2 |
 | Punch, left and right | LB, RB | L1, R1 |
 | Jump, hold to climb | A | Cross |
 | Climb, too | hold the left stick in | the same |
 | Hands up to block | B | Circle |
 | Use, board, carry, roar | X | Square |
-| Run & Gun: shoot, hold to aim closer | RT, LT | R2, L2 |
+| Run & Gun · shoot, hold to aim closer | RT, LT | R2, L2 |
 | Eat, and go again after a round | Y | Triangle |
 | Push to talk | D-pad up | the same |
-| Emote wheel: hold, right stick picks | D-pad down | the same |
+| Emote wheel · hold, right stick picks | D-pad down | the same |
 | Switch First Person and Third Person | View | Share |
 | Recenter the camera in Third Person or turn around in First Person | press the right stick in | the same |
 | Menu | Start | Options |
@@ -137,12 +189,47 @@ Plug one in or pair it, press any button and play. The game shows the button nam
 
 Nintendo pads work the same way, by where the buttons sit. The D-pad or the left stick walks through every menu. Look speed, flipped look and rumble are in the menu under Settings.
 
-## Links
+[Play now](https://fruits-and-panic.pages.dev) · [Studio links](https://links.akilluminati47.pages.dev) · [Report a bug](https://github.com/toejammer626/fruits-and-panic/issues)
 
-- **[Dev links](https://links.akilluminati47.pages.dev)**: everything else by the maker
+<sub>© 2026–2027 AK & Co. Studio. All rights reserved. You’re welcome to play and share gameplay videos. The source code is private.</sub>
 
-<!-- The game's own pages go here once they exist, one line each -->
-
----
-
-<sub>Copyright (c) 2026. All rights reserved. Playing and sharing videos is welcome. The game's source code is not public.</sub>
+<table align="center">
+<tr>
+<td align="center"><a href="https://fruits-and-panic.pages.dev"><img src="media/banana.png" width="88" alt="Fruits &amp; Panic"></a><br><a href="https://fruits-and-panic.pages.dev"><strong>Play</strong></a></td>
+<td align="center" dir="ltr">
+<strong>English</strong> ·
+<a href="README.es.md">Español</a> ·
+<a href="README.pt-BR.md">Português (Brasil)</a> ·
+<a href="README.pt.md">Português</a> ·
+<a href="README.fr.md">Français</a> ·
+<a href="README.de.md">Deutsch</a> ·
+<a href="README.it.md">Italiano</a> ·
+<a href="README.nl.md">Nederlands</a> ·
+<a href="README.da.md">Dansk</a> ·
+<a href="README.sv.md">Svenska</a> ·
+<a href="README.pl.md">Polski</a> ·
+<a href="README.cs.md">Čeština</a> ·
+<a href="README.hr.md">Hrvatski</a> ·
+<a href="README.sr.md">Srpski</a> ·
+<a href="README.bg.md">Български</a> ·
+<a href="README.ru.md">Русский</a> ·
+<a href="README.el.md">Ελληνικά</a> ·
+<a href="README.hu.md">Magyar</a> ·
+<a href="README.ro.md">Română</a> ·
+<a href="README.gl.md">Galego</a> ·
+<a href="README.sq.md">Shqip</a> ·
+<a href="README.tr.md">Türkçe</a> ·
+<a href="README.ar.md">العربية</a> ·
+<a href="README.fa.md">فارسی</a> ·
+<a href="README.ja.md">日本語</a> ·
+<a href="README.ko.md">한국어</a> ·
+<a href="README.zh-CN.md">简体中文</a> ·
+<a href="README.zh-TW.md">繁體中文</a> ·
+<a href="README.vi.md">Tiếng Việt</a> ·
+<a href="README.lo.md">ລາວ</a> ·
+<a href="README.id.md">Bahasa Indonesia</a> ·
+<a href="README.fil.md">Filipino</a> ·
+<a href="README.ceb.md">Cebuano</a>
+</td>
+</tr>
+</table>
