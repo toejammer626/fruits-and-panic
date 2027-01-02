@@ -68,6 +68,7 @@ Press a painted tile to change a setting. The rim flashes as the tile moves. Cho
 | **Fist / thrown fruit (head)** | 1 hit | 2 hits = black eyes, 3rd before healing = knocked out for 2 s. Heals after 5 s; eating a fruit heals 1 hit. Block with hands up. |
 | **Apple or mango** | Counts as 2 hits | Heavier than other fruit, thrown or from the fruit gun. |
 | **Fruit gun (Run & Gun)** | 12 HP per ape | Orange 4 dmg (14). Kiwi 3 (38, fast). Plum 3 (38, fast). Apple 8 (12). Pear 4 (14). Mango 8 (10). 5 s without a hit = full heal. |
+| **Snowball (thrown)** | No bruise to players | Puts out a burning ape in one hit. Only for throwing (not in the fruit gun). |
 | **Alpha cage** | 5 blows on the lock | 6–9 blows elsewhere on the cage. A hot lock cools if left alone. The Alpha itself doesn't bruise. |
 | **Food Fight waves** | Varies by ape | Runners/thieves/climbers: 1 hit. Big ones: 3 hits. Alpha (every 5th wave): much tougher. |
 
