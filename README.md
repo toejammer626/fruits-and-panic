@@ -46,7 +46,7 @@
 <a href="https://fruits-and-panic.pages.dev"><img src="media/play.png" alt="Play" height="64"></a>
 <a href="https://links.akilluminati47.pages.dev"><img src="media/links.png" alt="AK &amp; Co. Studio" height="64"></a>
 
-**[Fruits & Panic](https://fruits-and-panic.pages.dev) · 1.23.2 · Alpha**<br>
+**[Fruits & Panic](https://fruits-and-panic.pages.dev) · 1.23.6 · Alpha**<br>
 WebXR · PC · [AK & Co. Studio](https://links.akilluminati47.pages.dev)
 
 </div>
@@ -60,6 +60,16 @@ Push the ground behind you to run, shove down to jump, and pull yourself up tree
 Touch an ape with an open hand or a fist to play as that character. You can keep your hand out as you move between apes. Your own choice appears in black lettering on a gold wooden nameplate. Each player chooses independently.
 
 Press a painted tile to change a setting. The rim flashes as the tile moves. Choose the maps at the podium and use the blue **Start** button on the **Match rules** board.
+
+## What to expect
+
+| | Damage / effect | Notes |
+|---|---|---|
+| **Fist / thrown fruit (head)** | 1 hit | 2 hits = black eyes, 3rd before healing = knocked out for 2 s. Heals after 5 s; eating a fruit heals 1 hit. Block with hands up. |
+| **Apple or mango** | Counts as 2 hits | Heavier than other fruit, thrown or from the fruit gun. |
+| **Fruit gun (Run & Gun)** | 12 HP per ape | Orange 4 dmg (14). Kiwi 3 (38, fast). Plum 3 (38, fast). Apple 8 (12). Pear 4 (14). Mango 8 (10). 5 s without a hit = full heal. |
+| **Alpha cage** | 5 blows on the lock | 6–9 blows elsewhere on the cage. A hot lock cools if left alone. The Alpha itself doesn't bruise. |
+| **Food Fight waves** | Varies by ape | Runners/thieves/climbers: 1 hit. Big ones: 3 hits. Alpha (every 5th wave): much tougher. |
 
 ## Games
 
